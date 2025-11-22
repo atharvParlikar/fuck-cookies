@@ -5,6 +5,12 @@ export default defineConfig({
   plugins: [react()],
   server: {
     port: 3000,
-    strictPort: true
+    strictPort: true,
+    host: true, // Listen on all addresses
+    allowedHosts: [
+      'alpha.usuals.ai',
+      'localhost',
+      '.usuals.ai' // Allow all subdomains of usuals.ai
+    ]
   }
 });
